@@ -33,13 +33,15 @@ public enum Model {
         /// Compares two `Model.ID` instances for equality.
         /// The comparison is case-insensitive.
         public static func == (lhs: Model.ID, rhs: Model.ID) -> Bool {
-            return lhs.rawValue.caseInsensitiveCompare(rhs.rawValue) == .orderedSame
+            let (left, right) = (lhs.rawValue, rhs.rawValue)
+            return left.caseInsensitiveCompare(right) == .orderedSame
         }
 
         /// Compares two `Model.ID` instances for ordering.
         /// The comparison is case-insensitive.
         public static func < (lhs: Model.ID, rhs: Model.ID) -> Bool {
-            return lhs.rawValue.caseInsensitiveCompare(rhs.rawValue) == .orderedAscending
+            let (left, right) = (lhs.rawValue, rhs.rawValue)
+            return left.caseInsensitiveCompare(right) == .orderedAscending
         }
 
         // MARK: RawRepresentable
