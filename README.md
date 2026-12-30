@@ -1,3 +1,11 @@
+# mattt-ollama-swift
+
+A fork of [mattt/ollama-swift](https://github.com/mattt/ollama-swift) 1.9.3, not finished: its code is still the original's. Not affiliated with mattt.
+
+The original is the work of mattt, under the MIT licence (`LICENSE.md`), and is available at the link above. Take the original until this fork is finished.
+
+## The original's README
+
 # Ollama Swift Client
 
 A Swift client library for interacting with the
