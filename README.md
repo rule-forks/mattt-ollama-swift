@@ -1318,3 +1318,7 @@ and call functions instead of storing references to them, such as `client.embed(
 
 This project is available under the MIT license.
 See the [LICENSE](LICENSE.md) file for more info.
+
+## What is kept from ollama-swift 2.0.0
+
+- `Sources/Ollama`: the original's code, unchanged; its module has the name of the module of rule.codes' own Ollama package, and Swift takes no two modules of one name in one build

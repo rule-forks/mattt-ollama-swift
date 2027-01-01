@@ -16,14 +16,17 @@ let package = Package(
     products: [
         .library(
             name: "Ollama",
-            targets: ["Ollama"])
+            targets: ["Ollama"]
+        )
     ],
     targets: [
         .target(
             name: "Ollama",
-            dependencies: []),
+            dependencies: []
+        ),
         .testTarget(
             name: "OllamaTests",
-            dependencies: ["Ollama"]),
+            dependencies: [.target(name: "Ollama")]
+        ),
     ]
 )
